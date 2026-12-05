@@ -1,0 +1,44 @@
+---
+title: "Circular Investment and Firm Valuation"
+author: Tom Bischoff, Robert Schwanbeck, Samantha Lawrence
+format: pdf
+---
+
+# 1. Test Examples
+
+## EGJ Equation
+
+Organization $i$ owns share $C_{ij}$ of organization $j$. Book values solve
+
+$$
+V = Dp + CV \quad\Longrightarrow\quad V = (I - C)^{-1} D p,
+$$ {#eq-book}
+
+and market values remove the double counting:
+
+$$
+v = \widehat{C}\,(I - C)^{-1} D p, \qquad \widehat{C}_{jj} = 1 - \sum_i C_{ij}.
+$$ {#eq-market}
+
+## Python
+
+```{python}
+#| echo: false
+import numpy as np
+
+C = np.array([[0.0, 0.2, 0.1],
+              [0.3, 0.0, 0.2],
+              [0.1, 0.2, 0.0]])
+D, p = np.eye(3), np.ones(3)
+
+V = np.linalg.solve(np.eye(3) - C, D @ p)
+v = np.diag(1 - C.sum(axis=0)) @ V
+v.round(3)
+```
+
+Using @eq-market, total market value is `{python} f"{v.sum():.2f}"`, the same as
+total primitive asset value ($\mathbf{1}^\top p = 3$): cross-holdings move value
+around but do not create it.
+
+# 2. Section 2
+
