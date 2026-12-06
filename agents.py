@@ -1,7 +1,7 @@
 """Agents: assets and firms.
 
-An agent method changes only that agent's own attributes. Anything that
-changes two parties at once, such as a trade or a revenue payment, is a method
+An agent method changes only that agent's own attributes. Anything interaction that
+involves two parties, such as a trade or a revenue payment, is a method
 on the model. Agents read holdings from ``self.model.graph`` and firm values
 from ``self.model.valuation``.
 """
@@ -17,12 +17,12 @@ if TYPE_CHECKING:
 
 
 class Asset(Agent):
-    """A primitive asset, such as a revenue source. Its value is exogenous.
+    """A primitive asset (e.g., a revenue source). Its value is exogenous.
 
     Args:
         model: The economy the asset belongs to.
         revenue: Revenue the whole asset generates each step.
-        total_shares: Shares the asset has issued.
+        total_shares: Total number of existing shares of the asset.
     """
 
     REVENUE_MULTIPLE = 10.0  # asset value per unit of revenue
@@ -32,17 +32,19 @@ class Asset(Agent):
     def __init__(
         self,
         model: Economy,
+        cash: float = 1000.0,
         revenue: float = 100.0,
         total_shares: float = 100.0,
     ) -> None:
         super().__init__(model)
+        self.cash = cash
         self.revenue = revenue
         self.total_shares = total_shares
 
     @property
     def value(self) -> float:
         """Return the value of the whole asset."""
-        return self.REVENUE_MULTIPLE * self.revenue
+        return self.cash + self.REVENUE_MULTIPLE * self.revenue
 
     @property
     def share_price(self) -> float:
@@ -57,14 +59,16 @@ class Asset(Agent):
             sigma=self.REVENUE_VOLATILITY,
         )
 
+        self.cash += self.revenue
+
 
 class Firm(Agent):
     """A firm that holds cash, asset stakes and stakes in other firms.
 
     Args:
         model: The economy the firm belongs to.
-        cash: Starting cash.
-        total_shares: Shares the firm has issued.
+        cash: Free cash the firm can use to buy assets or other firms.
+        total_shares: Total number of existing shares the firm has issued.
     """
 
     def __init__(
@@ -77,6 +81,11 @@ class Firm(Agent):
         self.cash = cash
         self.total_shares = total_shares
 
+    @property
+    def value(self) -> float:
+        """Return the value of the whole firm."""
+        return float(self.model.valuation.book[self.model.graph.firm_index[self]])
+    
     @property
     def share_price(self) -> float:
         """Return book value per share, as of the model's last revaluation."""
