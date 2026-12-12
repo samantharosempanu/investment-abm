@@ -201,12 +201,14 @@ def FirmValues(model: Economy) -> None:
 
 @solara.component
 def EconomyOverTime(model: Economy) -> None:
-    """Draw the collected economy-wide data as four small charts."""
+    """Draw the collected economy-wide data as six small charts."""
     update_counter.get()
     data = model.datacollector.get_model_vars_dataframe()
 
-    fig = Figure()
-    (values, circular), (concentration, failures) = fig.subplots(2, 2, sharex=True)
+    fig = Figure(figsize=(6.4, 7.0))
+    (values, circular), (concentration, failures), (integration, diversification) = fig.subplots(
+        3, 2, sharex=True
+    )
     fig.suptitle("Economy over time", x=0.02, ha="left", fontsize=11)
 
     values.plot(data["book_value"], color=BLUE, label="Book")
@@ -232,10 +234,16 @@ def EconomyOverTime(model: Economy) -> None:
     failures.yaxis.set_major_locator(MaxNLocator(integer=True))
     failures.legend(loc="upper left")
 
+    integration.plot(data["integration"], color=VIOLET)
+    integration.set(title="Integration: share held by other firms", ylim=(0, 1))
+
+    diversification.plot(data["diversification"], color=VIOLET)
+    diversification.set_title("Diversification: holders per firm")
+
     # The x axis is shared; whole steps only, and a usable range at step 0.
     values.set_xlim(0, max(len(data) - 1, 1))
     values.xaxis.set_major_locator(MaxNLocator(integer=True))
-    for ax in (concentration, failures):
+    for ax in (integration, diversification):
         ax.set_xlabel("Step")
     solara.FigureMatplotlib(fig)
 
