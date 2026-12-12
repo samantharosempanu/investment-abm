@@ -1,17 +1,30 @@
-# Virtual environment
-.env
+# Python virtual environment
 .venv/
+
+# Local environment variables
+.env
+
+# Editor settings
 .vscode/
 
-# Mac
+# macOS
 .DS_Store
 
-# Python
-__pycache__/
-*.pyc
-
-# Claude
+# Claude Code
 .claude/
 
-# Experiment output
+# Python caches
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+
+# Quarto cache
+.quarto/
+
+# Documents
+*.docx
+*.pdf
+
+# Experiment results
 results/
