@@ -1,0 +1,97 @@
+Industry name,Number of firms,Cash (US $ millions),Cash/Firm Value,Cash/Revenues,Cash/Total Assets
+Advertising,52,6566.63,0.0773,0.178,0.1015
+Aerospace/Defense,79,47945.08,0.0261,0.0958,0.059
+Air Transport,23,19235.64,0.0711,0.0785,0.0604
+Apparel,35,4864.6,0.046,0.0769,0.0765
+Auto & Truck,33,59523.45,0.0299,0.1197,0.0775
+Auto Parts,35,7550.34,0.0945,0.0858,0.0957
+Bank (Money Center),15,1246470.0,0.2317,NA,0.0851
+Banks (Regional),568,240700.13,0.2348,NA,0.0467
+Beverage (Alcoholic),14,1631.5,0.0237,0.0595,0.0291
+Beverage (Soft),27,26931.49,0.0344,0.148,0.0898
+Broadcasting,24,10067.06,0.0918,0.1409,0.0846
+Brokerage & Investment Banking,32,349375.42,0.1451,0.9811,0.083
+Building Materials,41,8345.7,0.0316,0.0668,0.0586
+Business & Consumer Services,155,28593.41,0.0402,0.1061,0.0786
+Cable TV,9,13478.1,0.0289,0.0612,0.0246
+Chemical (Basic),29,9536.36,0.0891,0.0827,0.0658
+Chemical (Diversified),4,1109.66,0.0975,0.0909,0.0702
+Chemical (Specialty),59,22432.14,0.0391,0.1078,0.0559
+Coal & Related Energy,16,3581.45,0.1403,0.414,0.1948
+Computer Services,64,25473.05,0.048,0.0745,0.076
+Computers/Peripherals,36,66833.07,0.0147,0.0992,0.1036
+Construction Supplies,40,19572.15,0.0294,0.0978,0.0686
+Diversified,20,96658.59,0.0642,0.2115,0.07
+Drugs (Biotechnology),496,75965.81,0.042,0.347,0.1373
+Drugs (Pharmaceutical),228,79142.2,0.0316,0.2036,0.088
+Education,32,4996.38,0.0826,0.1791,0.1252
+Electrical Equipment,112,21753.97,0.0353,0.1618,0.093
+Electronics (Consumer & Office),8,270.92,0.1052,0.1069,0.1583
+Electronics (General),114,24627.29,0.0428,0.1432,0.1085
+Engineering/Construction,48,11254.47,0.0374,0.0674,0.0808
+Entertainment,92,39047.07,0.0336,0.1509,0.0787
+Environmental & Waste Services,53,3685.49,0.0125,0.0468,0.0309
+Farming/Agriculture,35,12016.66,0.0387,0.054,0.0491
+Financial Svcs. (Non-bank & Insurance),176,306025.14,0.0269,0.5233,0.0248
+Food Processing,78,11117.68,0.0256,0.0385,0.0279
+Food Wholesalers,13,1137.85,0.0106,0.0049,0.0155
+Furn/Home Furnishings,27,3132.56,0.0419,0.0583,0.0522
+Green & Renewable Energy,15,981.27,0.019,0.1525,0.0139
+Healthcare Products,204,45748.94,0.0325,0.1602,0.0842
+Healthcare Support Services,104,100543.6,0.0751,0.0372,0.0749
+Heathcare Information and Technology,115,20581.78,0.0246,0.134,0.0586
+Homebuilding,30,17534.86,0.08,0.1036,0.0997
+Hospitals/Healthcare Facilities,31,6758.78,0.0232,0.0402,0.0387
+Hotel/Gaming,63,53172.6,0.0496,0.2258,0.1082
+Household Products,110,21152.17,0.0314,0.0991,0.0739
+Information Services,15,2332.0,0.0254,0.0576,0.0421
+Insurance (General),21,6309.46,0.025,0.1107,0.0305
+Insurance (Life),20,75841.85,0.1967,0.3144,0.0256
+Insurance (Prop/Cas.),57,31938.83,0.0468,0.073,0.0245
+Investments & Asset Management,283,121570.67,0.0992,0.6043,0.0587
+Machinery,105,20225.02,0.0291,0.1028,0.0695
+Metals & Mining,73,11952.53,0.0463,0.196,0.1112
+Office Equipment & Services,14,1143.68,0.0555,0.0842,0.0712
+Oil/Gas (Integrated),4,23760.9,0.0244,0.0439,0.0275
+Oil/Gas (Production and Exploration),142,18232.24,0.0273,0.0752,0.0268
+Oil/Gas Distribution,23,4185.35,0.0089,0.0393,0.0129
+Oilfield Svcs/Equip.,97,28716.79,0.0559,0.0439,0.0601
+Packaging & Container,19,6174.83,0.0346,0.0555,0.039
+Paper/Forest Products,6,749.4,0.0625,0.0681,0.0687
+Power,46,27061.56,0.0145,0.069,0.0152
+Precious Metals,56,10311.0,0.0453,0.2839,0.1124
+Publishing & Newspapers,19,2957.96,0.0675,0.1231,0.0944
+R.E.I.T.,190,43689.06,0.0191,0.207,0.0237
+Real Estate (Development),14,2020.16,0.1521,0.5443,0.1306
+Real Estate (General/Diversified),12,569.27,0.0783,0.5799,0.0928
+Real Estate (Operations & Services),54,8565.95,0.0498,0.0767,0.0825
+Recreation,49,6379.82,0.0562,0.1156,0.0806
+Reinsurance,1,4625.0,0.2411,0.2074,0.0304
+Restaurant/Dining,64,15879.99,0.0199,0.0846,0.0695
+Retail (Automotive),34,7622.71,0.0208,0.027,0.0401
+Retail (Building Supply),14,5227.62,0.0081,0.0184,0.0287
+Retail (Distributors),62,10803.4,0.0236,0.0459,0.0424
+Retail (General),23,115006.27,0.0268,0.0582,0.0882
+Retail (Grocery and Food),15,7344.33,0.0514,0.0266,0.0698
+Retail (REITs),26,4800.22,0.0148,0.1807,0.0209
+Retail (Special Lines),94,27552.97,0.053,0.091,0.1304
+Rubber& Tires,3,812.79,0.0701,0.0444,0.0401
+Semiconductor,66,82461.56,0.0102,0.1623,0.0853
+Semiconductor Equip,31,22690.14,0.0313,0.2461,0.1677
+Shipbuilding & Marine,8,345.34,0.0254,0.0452,0.0271
+Shoe,11,8838.82,0.0665,0.1454,0.1757
+Software (Entertainment),77,43994.82,0.0078,0.0713,0.0486
+Software (Internet),29,9996.17,0.028,0.275,0.1007
+Software (System & Application),309,135068.23,0.0183,0.2123,0.0836
+Steel,19,5802.8,0.0438,0.0536,0.0553
+Telecom (Wireless),12,4746.6,0.0132,0.0495,0.0204
+Telecom. Equipment,57,19710.98,0.0268,0.1793,0.092
+Telecom. Services,39,33247.08,0.0421,0.115,0.037
+Tobacco,10,7926.8,0.0184,0.1199,0.0734
+Transportation,19,26706.31,0.0509,0.0879,0.0852
+Transportation (Railroads),4,2872.7,0.0083,0.056,0.0177
+Trucking,26,3182.62,0.0212,0.0378,0.0324
+Utility (General),14,2126.0,0.0033,0.0176,0.0033
+Utility (Water),14,344.22,0.0046,0.033,0.0049
+Total Market,5994,4241547.31,0.045,0.1868,0.058
+Total Market (without financials),4822,1863315.81,0.026,0.0925,0.0617

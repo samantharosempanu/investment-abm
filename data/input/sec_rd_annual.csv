@@ -1,0 +1,8 @@
+firm,ticker,cik,fiscal_year,start,end,rd,revenue,rd_share,concept
+Alphabet,GOOGL,1652044,2025,2025-01-01,2025-12-31,61.087,402.836,0.151642,ResearchAndDevelopmentExpense
+Microsoft,MSFT,789019,2026,2025-07-01,2026-06-30,35.562,331.839,0.107166,ResearchAndDevelopmentExpense
+Nvidia,NVDA,1045810,2026,2025-01-27,2026-01-25,18.497,215.938,0.085659,ResearchAndDevelopmentExpense
+Meta,META,1326801,2025,2025-01-01,2025-12-31,57.372,200.966,0.285481,ResearchAndDevelopmentExpense
+Broadcom,AVGO,1730168,2025,2024-11-04,2025-11-02,10.977,63.887,0.171819,ResearchAndDevelopmentExpense
+Oracle,ORCL,1341439,2026,2025-06-01,2026-05-31,10.272,67.357,0.152501,ResearchAndDevelopmentExpense
+AMD,AMD,2488,2025,2024-12-29,2025-12-27,8.091,34.639,0.233581,ResearchAndDevelopmentExpense

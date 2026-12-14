@@ -1,0 +1,38 @@
+constant,model,data,basis
+MEAN_REVENUE,74.0,73.934031,mean revenue over the last four quarters
+REVENUE_SPREAD,1.0,1.004027,standard deviation of log revenue
+REVENUE_MULTIPLE,50.0,62.8,"4 x EV/Sales, semiconductors"
+REVENUE_MULTIPLE,50.0,45.64,"4 x EV/Sales, system and application software"
+GROWTH,0.03,0.038322,"median g, seasonally adjusted quarterly growth, 5 years"
+GROWTH,0.03,0.037921,"median g, annual growth, 5 years"
+VOLATILITY,0.04,0.032499,"median sigma, seasonally adjusted quarterly growth, 5 years"
+VOLATILITY,0.04,0.040323,"median sigma, annual growth, 5 years"
+START_CASH,82.0,82.462,mean cash and short-term marketable securities
+COST_SHARE,0.5,0.536464,"median cost elasticity x (1 - median operating margin), seasonally adjusted quarterly growth, 5 years"
+COST_SHARE,0.5,0.433448,"median cost elasticity x (1 - median operating margin), annual growth, 5 years"
+FIXED_COST_SHARE,0.2,0.132654,"(1 - median cost elasticity) x (1 - median operating margin), seasonally adjusted quarterly growth, 5 years"
+FIXED_COST_SHARE,0.2,0.23567,"(1 - median cost elasticity) x (1 - median operating margin), annual growth, 5 years"
+,,1.22064,median cash / quarterly revenue
+,,0.146909,median cash / total assets
+,,0.152501,"median R&D / revenue, latest fiscal year"
+,,0.330882,"median operating margin, last four quarters"
+,,0.801748,"median cost elasticity, seasonally adjusted quarterly growth, 5 years"
+,,0.647791,"median cost elasticity, annual growth, 5 years"
+,,15.7,"Damodaran psdata: EV/Sales, Semiconductor"
+,,11.41,"Damodaran psdata: EV/Sales, Software (System & Application)"
+,,3.97,"Damodaran psdata: EV/Sales, Total Market"
+,,0.1055,"Damodaran wacc: Cost of Capital, Semiconductor"
+,,0.0934,"Damodaran wacc: Cost of Capital, Software (System & Application)"
+,,0.0696,"Damodaran wacc: Cost of Capital, Total Market"
+,,0.1171,"Damodaran histgr: Expected Growth in Revenues - Next 5 years, Semiconductor"
+,,0.1233,"Damodaran histgr: Expected Growth in Revenues - Next 5 years, Software (System & Application)"
+,,0.1571,"Damodaran histgr: Expected Growth in Revenues - Next 5 years, Total Market"
+,,0.0853,"Damodaran cash: Cash/Total Assets, Semiconductor"
+,,0.0836,"Damodaran cash: Cash/Total Assets, Software (System & Application)"
+,,0.058,"Damodaran cash: Cash/Total Assets, Total Market"
+,,0.1623,"Damodaran cash: Cash/Revenues, Semiconductor"
+,,0.2123,"Damodaran cash: Cash/Revenues, Software (System & Application)"
+,,0.1868,"Damodaran cash: Cash/Revenues, Total Market"
+,,0.1536,"Damodaran R&D: Current R&D as % of Revenue, Semiconductor"
+,,0.1598,"Damodaran R&D: Current R&D as % of Revenue, Software (System & Application)"
+,,0.0374,"Damodaran R&D: Current R&D as % of Revenue, Total Market"
