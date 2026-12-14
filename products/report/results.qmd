@@ -81,7 +81,6 @@ Across the four runs, integration at step 50 rose from 0.038 to 0.713, and the n
 
 Stakes and purchase commitments at the end of the run (top), each firm's book value by source at the end of the run (middle), and the economy over time (bottom), from the smallest (left) to the largest (right) investment settings. Seed 1, failure threshold 0.90, 15% of revenue lost in the shock, other settings default.
 :::
-Figure 2. Each firm's book value by source at the end of the run, with the smallest (left) and largest (right) investment settings. Seed 1, failure threshold 0.90, 15% of revenue lost in the shock, other settings default.
 
 ### 3. Length of the Investment Phase
 The third experiment varied how long firms invested before the shock, from 20 to 150 steps, with seed 42 and a failure threshold of 0.90. Each run continued for 50 steps after the investment phase. The shock hit a different set of three firms in each run, because a longer investment phase uses more random draws before the shock.
